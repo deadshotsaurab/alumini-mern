@@ -1,0 +1,12 @@
+# root
+node_modules/
+.env
+
+# all subfolders
+**/node_modules
+**/.env
+
+# build outputs
+dist/
+build/
+.vite/
