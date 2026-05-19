@@ -263,4 +263,4 @@ GET /settings
 
 ## 📄 License
 
-[MIT](LICENSE) © Rana Junaid Hashim
+[MIT](LICENSE) © saurabh tiwari
